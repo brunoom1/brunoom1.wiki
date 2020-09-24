@@ -1,0 +1,1 @@
+1 - Uma extensão para o Visual Studio Code, que permita de maneira simples indicar cores a partir de uma cor selecionada no código a partir de um hexadecimal.
